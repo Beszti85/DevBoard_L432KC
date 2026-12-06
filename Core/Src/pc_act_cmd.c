@@ -72,5 +72,8 @@ void PC_ExecCmdHandler( uint8_t* ptrRxBuffer, uint8_t* ptrTxBuffer )
     case NRF24_WRITE_REG_1BYTE:
       NRF24L01_WriteRegister1Byte( &RFHandler, (NRF24L01_RegParam_e)ptrRxBuffer[1u], ptrRxBuffer[2u] );
       break;
+    default:
+      ptrTxBuffer[0u] = CMD_ID_NOT_FOUND;
+      break;
   }
 }

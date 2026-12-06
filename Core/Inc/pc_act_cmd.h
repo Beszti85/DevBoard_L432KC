@@ -22,6 +22,9 @@
 #define NRF24_READ_REG_1BYTE        0x15u
 #define NRF24_WRITE_REG_1BYTE       0x16u
 
+#define CMD_ID_NOT_FOUND            0xFEu
+#define CMD_INTERNAL_ERROR          0xFDu
+
 void PC_ExecCmdHandler( uint8_t* ptrRxBuffer, uint8_t* ptrTxBuffer );
 
 #endif /* INC_PC_ACT_CMD_H_ */
