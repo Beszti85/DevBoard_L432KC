@@ -31,7 +31,7 @@
 #if (USE_SPI_MODULE == 1)
 #include "spi_module.h"
 #endif
-#include "nrf24l01.h"
+#include "nrf24l01_hal.h"
 //#include "lcd_char.h"
 #include "flash.h"
 #include "esp8266_at.h"

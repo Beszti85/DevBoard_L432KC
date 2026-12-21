@@ -9,7 +9,7 @@
 #include "flash.h"
 #include "ds1307.h"
 #include "led.h"
-#include "nrf24l01.h"
+#include "nrf24l01_hal.h"
 
 extern FLASH_Handler_t FlashHandler;
 extern DS1307_Handler_t DS1307_Handle;
